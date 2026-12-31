@@ -1,0 +1,241 @@
+employee_id,country,currency,cost_center,hire_date,termination_date,monthly_salary
+E1001,Senegal,XOF,Finance,2022-10-01,,644000.0
+E1002,Senegal,XOF,Support,2022-05-01,,515000.0
+E1003,Senegal,XOF,Finance,2023-08-01,,644000.0
+E1004,Senegal,XOF,Operations,2023-12-01,,269000.0
+E1005,Senegal,XOF,Operations,2025-07-01,,1288000.0
+E1006,Senegal,XOF,Engineering,2025-05-01,,1008000.0
+E1007,Senegal,XOF,Support,2026-11-02,,364000.0
+E1008,Senegal,XOF,Engineering,2022-06-01,,515000.0
+E1009,Senegal,XOF,Operations,2025-12-01,2026-11-20,269000.0
+E1010,Senegal,XOF,Engineering,2025-02-01,,235000.0
+E1011,Senegal,XOF,Support,2024-01-01,,784000.0
+E1012,Senegal,XOF,Operations,2022-07-01,,1008000.0
+E1013,Senegal,XOF,Support,2022-08-01,,437000.0
+E1014,Senegal,XOF,Finance,2025-10-01,,314000.0
+E1015,Senegal,XOF,Operations,2022-05-01,,644000.0
+E1016,Senegal,XOF,Operations,2022-07-01,,269000.0
+E1017,Senegal,XOF,Finance,2024-12-01,,515000.0
+E1018,Senegal,XOF,Support,2025-07-01,,269000.0
+E1019,Senegal,XOF,Finance,2024-05-01,,235000.0
+E1020,Senegal,XOF,Operations,2023-03-01,,784000.0
+E1021,Senegal,XOF,Operations,2025-04-01,,364000.0
+E1022,Senegal,XOF,Operations,2022-04-01,,269000.0
+E1023,Senegal,XOF,Operations,2022-02-01,,269000.0
+E1024,Senegal,XOF,Operations,2022-05-01,,644000.0
+E1025,Senegal,XOF,Operations,2022-06-01,,1288000.0
+E1026,Senegal,XOF,Operations,2024-12-01,,314000.0
+E1027,Senegal,XOF,Operations,2025-07-01,,235000.0
+E1028,Senegal,XOF,Support,2025-04-01,,1008000.0
+E1029,Senegal,XOF,Operations,2023-01-01,,1288000.0
+E1030,Senegal,XOF,Operations,2022-05-01,,235000.0
+E1031,Senegal,XOF,Operations,2024-07-01,,515000.0
+E1032,Senegal,XOF,Engineering,2025-01-01,,644000.0
+E1033,Senegal,XOF,Operations,2024-08-01,,1288000.0
+E1034,Senegal,XOF,Engineering,2024-08-01,,515000.0
+E1035,Senegal,XOF,Engineering,2024-04-01,,644000.0
+E1036,Senegal,XOF,Operations,2026-11-11,,1288000.0
+E1037,Senegal,XOF,Support,2024-07-01,,269000.0
+E1038,Senegal,XOF,Finance,2024-06-01,,364000.0
+E1039,Senegal,XOF,Operations,2026-11-02,,644000.0
+E1040,Senegal,XOF,Support,2024-07-01,,235000.0
+E1041,Senegal,XOF,Engineering,2024-10-01,,1288000.0
+E1042,Senegal,XOF,Support,2023-08-01,,784000.0
+E1043,Senegal,XOF,Operations,2023-02-01,,1008000.0
+E1044,Senegal,XOF,Engineering,2024-11-01,,1288000.0
+E1045,Senegal,XOF,Finance,2023-05-01,,364000.0
+E1046,Senegal,XOF,Support,2026-11-11,,437000.0
+E1047,Senegal,XOF,Support,2025-05-01,,269000.0
+E1048,Senegal,XOF,Support,2022-05-01,,269000.0
+E1049,Senegal,XOF,Support,2023-01-01,,1008000.0
+E1050,Senegal,XOF,Operations,2025-01-01,,515000.0
+E1051,Senegal,XOF,Engineering,2025-10-01,,1288000.0
+E1052,Senegal,XOF,Support,2023-11-01,,1288000.0
+E1053,Senegal,XOF,Engineering,2022-12-01,,515000.0
+E1054,Senegal,XOF,Support,2023-09-01,,235000.0
+E1055,Senegal,XOF,Operations,2023-02-01,,364000.0
+E1056,Senegal,XOF,Operations,2023-04-01,,515000.0
+E1057,Senegal,XOF,Engineering,2022-02-01,,235000.0
+E1058,Senegal,XOF,Operations,2022-12-01,,314000.0
+E1059,Senegal,XOF,Support,2023-01-01,,784000.0
+E1060,Senegal,XOF,Operations,2024-05-01,,644000.0
+E1061,Senegal,XOF,Operations,2025-04-01,,314000.0
+E1062,Senegal,XOF,Support,2025-04-01,,314000.0
+E1063,Senegal,XOF,Support,2024-12-01,,269000.0
+E1064,Senegal,XOF,Finance,2023-09-01,,437000.0
+E1065,Senegal,XOF,Operations,2025-11-01,,644000.0
+E1066,Senegal,XOF,Support,2024-08-01,,314000.0
+E1067,Senegal,XOF,Finance,2025-07-01,,784000.0
+E1068,Senegal,XOF,Support,2022-08-01,,784000.0
+E1069,Senegal,XOF,Support,2023-09-01,2026-11-10,515000.0
+E1070,Senegal,XOF,Finance,2023-07-01,,1288000.0
+E1071,Senegal,XOF,Support,2025-12-01,,644000.0
+E1072,Senegal,XOF,Engineering,2023-11-01,,644000.0
+E1073,Senegal,XOF,Finance,2022-06-01,,784000.0
+E1074,Senegal,XOF,Support,2023-03-01,,364000.0
+E1075,Senegal,XOF,Operations,2023-03-01,,437000.0
+E1076,Senegal,XOF,Operations,2024-01-01,,437000.0
+E1077,Senegal,XOF,Operations,2025-08-01,,644000.0
+E1078,Senegal,XOF,Finance,2022-09-01,,644000.0
+E1079,Senegal,XOF,Support,2025-01-01,,314000.0
+E1080,Senegal,XOF,Engineering,2024-10-01,,269000.0
+E1081,Senegal,XOF,Engineering,2022-04-01,,235000.0
+E1082,Senegal,XOF,Engineering,2022-04-01,,314000.0
+E1083,Senegal,XOF,Operations,2022-11-01,,784000.0
+E1084,Senegal,XOF,Operations,2023-05-01,,437000.0
+E1085,Senegal,XOF,Operations,2023-02-01,,644000.0
+E1086,Senegal,XOF,Operations,2025-12-01,,1288000.0
+E1087,Senegal,XOF,Support,2025-11-01,,437000.0
+E1088,Senegal,XOF,Finance,2023-03-01,,314000.0
+E1089,Senegal,XOF,Operations,2023-11-01,,314000.0
+E1090,Senegal,XOF,Support,2023-03-01,,515000.0
+E1091,Senegal,XOF,Operations,2023-11-01,,784000.0
+E1092,Senegal,XOF,Support,2022-03-01,,269000.0
+E1093,Senegal,XOF,Support,2026-11-11,,235000.0
+E1094,Senegal,XOF,Finance,2025-12-01,,1008000.0
+E1095,Senegal,XOF,Operations,2025-07-01,,314000.0
+E1096,Senegal,XOF,Operations,2022-06-01,2026-10-30,784000.0
+E1097,Senegal,XOF,Operations,2025-12-01,,437000.0
+E1098,Senegal,XOF,Operations,2022-08-01,,644000.0
+E1099,Senegal,XOF,Support,2026-11-23,,437000.0
+E1100,Senegal,XOF,Support,2024-10-01,,235000.0
+E1101,Senegal,XOF,Support,2025-09-01,,784000.0
+E1102,Senegal,XOF,Operations,2022-04-01,2026-11-20,364000.0
+E1103,Senegal,XOF,Support,2025-12-01,,784000.0
+E1104,Senegal,XOF,Engineering,2025-02-01,,1288000.0
+E1105,Senegal,XOF,Finance,2024-06-01,,364000.0
+E1106,Senegal,XOF,Support,2022-05-01,,515000.0
+E1107,Senegal,XOF,Operations,2022-05-01,,515000.0
+E1108,Senegal,XOF,Engineering,2025-07-01,,269000.0
+E1109,Senegal,XOF,Support,2024-12-01,,437000.0
+E1110,Senegal,XOF,Operations,2022-02-01,,515000.0
+E1111,Uganda,UGX,Support,2022-02-01,,2808000.0
+E1112,Uganda,UGX,Operations,2025-02-01,,8280000.0
+E1113,Uganda,UGX,Operations,2024-05-01,,3312000.0
+E1114,Uganda,UGX,Operations,2022-07-01,,8280000.0
+E1115,Uganda,UGX,Support,2025-05-01,,6480000.0
+E1116,Uganda,UGX,Operations,2022-04-01,,2340000.0
+E1117,Uganda,UGX,Operations,2025-10-01,,1512000.0
+E1118,Uganda,UGX,Support,2023-01-01,,2016000.0
+E1119,Uganda,UGX,Support,2024-02-01,,2808000.0
+E1120,Uganda,UGX,Operations,2022-07-01,,5040000.0
+E1121,Uganda,UGX,Support,2026-11-25,,2016000.0
+E1122,Uganda,UGX,Engineering,2025-09-01,,2808000.0
+E1123,Uganda,UGX,Operations,2022-09-01,,2808000.0
+E1124,Uganda,UGX,Support,2022-04-01,,6480000.0
+E1125,Uganda,UGX,Support,2024-11-01,,4140000.0
+E1126,Uganda,UGX,Operations,2024-07-01,,1512000.0
+E1127,Uganda,UGX,Operations,2022-03-01,,1512000.0
+E1128,Uganda,UGX,Operations,2022-02-01,,2016000.0
+E1129,Uganda,UGX,Operations,2023-08-01,,4140000.0
+E1130,Uganda,UGX,Support,2022-07-01,,1728000.0
+E1131,Uganda,UGX,Support,2023-05-01,,1728000.0
+E1132,Uganda,UGX,Operations,2025-03-01,,3312000.0
+E1133,Uganda,UGX,Support,2023-05-01,,2016000.0
+E1134,Uganda,UGX,Support,2025-04-01,,8280000.0
+E1135,Uganda,UGX,Operations,2025-06-01,,2340000.0
+E1136,Uganda,UGX,Support,2023-09-01,,5040000.0
+E1137,Uganda,UGX,Operations,2022-12-01,,4140000.0
+E1138,Uganda,UGX,Operations,2025-06-01,,6480000.0
+E1139,Uganda,UGX,Engineering,2023-07-01,,2340000.0
+E1140,Uganda,UGX,Operations,2025-11-01,,1512000.0
+E1141,Uganda,UGX,Engineering,2022-09-01,,2340000.0
+E1142,Uganda,UGX,Support,2023-02-01,,2808000.0
+E1143,Uganda,UGX,Operations,2023-12-01,,1728000.0
+E1144,Uganda,UGX,Operations,2025-06-01,,2016000.0
+E1145,Uganda,UGX,Operations,2023-11-01,,2340000.0
+E1146,Uganda,UGX,Operations,2025-02-01,,1728000.0
+E1147,Uganda,UGX,Operations,2026-11-05,,8280000.0
+E1148,Uganda,UGX,Operations,2025-03-01,,2808000.0
+E1149,Uganda,UGX,Operations,2023-09-01,,4140000.0
+E1150,Uganda,UGX,Engineering,2024-07-01,,1728000.0
+E1151,Uganda,UGX,Support,2022-05-01,,2016000.0
+E1152,Uganda,UGX,Operations,2022-06-01,,2340000.0
+E1153,Uganda,UGX,Engineering,2025-01-01,,3312000.0
+E1154,Uganda,UGX,Finance,2023-08-01,,8280000.0
+E1155,Uganda,UGX,Operations,2025-04-01,,2340000.0
+E1156,Uganda,UGX,Engineering,2026-11-24,,8280000.0
+E1157,Uganda,UGX,Operations,2023-07-01,,2808000.0
+E1158,Uganda,UGX,Operations,2023-04-01,,3312000.0
+E1159,Uganda,UGX,Finance,2022-03-01,,6480000.0
+E1160,Uganda,UGX,Operations,2023-07-01,,3312000.0
+E1161,Uganda,UGX,Finance,2022-05-01,,4140000.0
+E1162,Uganda,UGX,Operations,2023-07-01,,5040000.0
+E1163,Uganda,UGX,Operations,2025-12-01,,6480000.0
+E1164,Uganda,UGX,Operations,2022-05-01,,6480000.0
+E1165,Uganda,UGX,Operations,2023-01-01,,2808000.0
+E1166,Uganda,UGX,Operations,2025-05-01,,1512000.0
+E1167,Uganda,UGX,Support,2025-06-01,,4140000.0
+E1168,Uganda,UGX,Support,2025-07-01,,8280000.0
+E1169,Uganda,UGX,Support,2026-11-11,,8280000.0
+E1170,Uganda,UGX,Operations,2022-12-01,,2808000.0
+E1171,Uganda,UGX,Operations,2022-02-01,,2340000.0
+E1172,Uganda,UGX,Operations,2024-07-01,,3312000.0
+E1173,Uganda,UGX,Finance,2023-01-01,,5040000.0
+E1174,Uganda,UGX,Engineering,2023-10-01,,4140000.0
+E1175,Uganda,UGX,Engineering,2025-06-01,,5040000.0
+E1176,Uganda,UGX,Operations,2024-10-01,,2340000.0
+E1177,Uganda,UGX,Operations,2025-07-01,,5040000.0
+E1178,Uganda,UGX,Support,2025-11-01,,3312000.0
+E1179,Uganda,UGX,Support,2024-08-01,,6480000.0
+E1180,Uganda,UGX,Engineering,2022-08-01,,8280000.0
+E1181,Uganda,UGX,Support,2022-11-01,,1512000.0
+E1182,Uganda,UGX,Engineering,2026-11-25,,6480000.0
+E1183,Uganda,UGX,Operations,2022-09-01,,1728000.0
+E1184,Uganda,UGX,Operations,2022-07-01,,2808000.0
+E1185,Uganda,UGX,Operations,2022-05-01,,1512000.0
+E1186,Uganda,UGX,Engineering,2024-07-01,,2808000.0
+E1187,Uganda,UGX,Support,2023-10-01,,1728000.0
+E1188,Uganda,UGX,Operations,2025-07-01,,3312000.0
+E1189,Uganda,UGX,Support,2022-12-01,,3312000.0
+E1190,Uganda,UGX,Finance,2025-01-01,,8280000.0
+E1191,Sierra Leone,SLE,Operations,2023-03-01,,9850.0
+E1192,Sierra Leone,SLE,Operations,2025-02-01,,32900.0
+E1193,Sierra Leone,SLE,Operations,2022-10-01,,42300.0
+E1194,Sierra Leone,SLE,Support,2023-01-01,,27000.0
+E1195,Sierra Leone,SLE,Operations,2023-06-01,,13150.0
+E1196,Sierra Leone,SLE,Operations,2025-04-01,,13150.0
+E1197,Sierra Leone,SLE,Engineering,2026-11-06,,42300.0
+E1198,Sierra Leone,SLE,Engineering,2022-02-01,,15300.0
+E1199,Sierra Leone,SLE,Operations,2023-07-01,,13150.0
+E1200,Sierra Leone,SLE,Operations,2024-08-01,,13150.0
+E1201,Sierra Leone,SLE,Support,2022-02-01,,21600.0
+E1202,Sierra Leone,SLE,Support,2026-11-04,,18350.0
+E1203,Sierra Leone,SLE,Finance,2022-07-01,,11300.0
+E1204,Sierra Leone,SLE,Operations,2025-05-01,,54050.0
+E1205,Sierra Leone,SLE,Support,2023-08-01,2026-10-30,42300.0
+E1206,Sierra Leone,SLE,Support,2025-03-01,,21600.0
+E1207,Sierra Leone,SLE,Engineering,2023-05-01,,13150.0
+E1208,Sierra Leone,SLE,Operations,2022-03-01,,32900.0
+E1209,Sierra Leone,SLE,Finance,2025-11-01,,54050.0
+E1210,Sierra Leone,SLE,Engineering,2022-10-01,,54050.0
+E1211,Sierra Leone,SLE,Engineering,2022-09-01,,13150.0
+E1212,Sierra Leone,SLE,Operations,2023-05-01,,32900.0
+E1213,Sierra Leone,SLE,Support,2022-12-01,,42300.0
+E1214,Sierra Leone,SLE,Operations,2022-09-01,,15300.0
+E1215,Sierra Leone,SLE,Operations,2025-05-01,,9850.0
+E1216,Sierra Leone,SLE,Operations,2022-09-01,,32900.0
+E1217,Sierra Leone,SLE,Finance,2025-06-01,,42300.0
+E1218,Sierra Leone,SLE,Support,2025-07-01,,13150.0
+E1219,Sierra Leone,SLE,Engineering,2022-03-01,,42300.0
+E1220,Sierra Leone,SLE,Engineering,2022-04-01,,13150.0
+E1221,Sierra Leone,SLE,Operations,2024-01-01,,21600.0
+E1222,Sierra Leone,SLE,Support,2022-06-01,,54050.0
+E1223,Sierra Leone,SLE,Engineering,2023-04-01,,13150.0
+E1224,Sierra Leone,SLE,Operations,2024-01-01,,18350.0
+E1225,Sierra Leone,SLE,Operations,2023-09-01,,15300.0
+E1226,Sierra Leone,SLE,Support,2025-08-01,,32900.0
+E1227,Sierra Leone,SLE,Finance,2022-03-01,,9850.0
+E1228,Sierra Leone,SLE,Finance,2023-07-01,,13150.0
+E1229,Sierra Leone,SLE,Finance,2023-07-01,,27000.0
+E1230,Sierra Leone,SLE,Finance,2022-01-01,,21600.0
+E1231,Sierra Leone,SLE,Operations,2024-12-01,,11300.0
+E1232,Sierra Leone,SLE,Engineering,2023-02-01,,54050.0
+E1233,Sierra Leone,SLE,Operations,2023-09-01,,42300.0
+E1234,Sierra Leone,SLE,Finance,2024-01-01,,42300.0
+E1235,Sierra Leone,SLE,Operations,2024-02-01,,42300.0
+E1236,Sierra Leone,SLE,Operations,2023-08-01,,42300.0
+E1237,Sierra Leone,SLE,Operations,2025-04-01,,11300.0
+E1238,Sierra Leone,SLE,Support,2022-05-01,,11300.0
+E1239,Sierra Leone,SLE,Support,2023-05-01,,13150.0
+E1240,Sierra Leone,SLE,Support,2023-06-01,,42300.0

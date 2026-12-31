@@ -1,0 +1,44 @@
+{
+ "Left, but still paid": [
+  "E1096",
+  "E1205"
+ ],
+ "New starter not paid": [
+  "E1007",
+  "E1039",
+  "E1147"
+ ],
+ "Pay differs from HR record": [
+  "E1035",
+  "E1065",
+  "E1111",
+  "E1188"
+ ],
+ "Paid twice": [
+  "E1143"
+ ],
+ "Take-home pay does not add up": [
+  "E1153",
+  "E1171"
+ ],
+ "Wrong cost center": [
+  "E1044",
+  "E1050",
+  "E1123",
+  "E1165",
+  "E1240"
+ ],
+ "Not in HR records": [
+  "E9001"
+ ],
+ "GL: old exchange rate": [
+  "Uganda"
+ ],
+ "GL: line missing": [
+  "Senegal/Support/employer_cost"
+ ],
+ "GL: wrong cost center": [
+  "Sierra Leone/Engineering/gross",
+  "Sierra Leone/Operations/gross"
+ ]
+}

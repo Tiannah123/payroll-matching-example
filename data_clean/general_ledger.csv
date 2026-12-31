@@ -1,0 +1,25 @@
+country,cost_center,account,fx_rate,amount_usd
+Senegal,Operations,gross,560.0,46770.81
+Senegal,Operations,employer_cost,560.0,7015.64
+Senegal,Support,gross,560.0,28779.76
+Senegal,Support,employer_cost,560.0,4316.96
+Senegal,Engineering,gross,560.0,19989.27
+Senegal,Engineering,employer_cost,560.0,2998.41
+Senegal,Finance,gross,560.0,15541.06
+Senegal,Finance,employer_cost,560.0,2331.17
+Uganda,Operations,gross,3600.0,39780.0
+Uganda,Operations,employer_cost,3600.0,5967.0
+Uganda,Support,gross,3600.0,22953.33
+Uganda,Support,employer_cost,3600.0,3443.0
+Uganda,Engineering,gross,3600.0,9110.0
+Uganda,Engineering,employer_cost,3600.0,1366.5
+Uganda,Finance,gross,3600.0,8950.0
+Uganda,Finance,employer_cost,3600.0,1342.5
+Sierra Leone,Operations,gross,23.5,22140.4
+Sierra Leone,Operations,employer_cost,23.5,3321.08
+Sierra Leone,Support,gross,23.5,14390.0
+Sierra Leone,Support,employer_cost,23.5,2158.5
+Sierra Leone,Engineering,gross,23.5,10789.34
+Sierra Leone,Engineering,employer_cost,23.5,1618.42
+Sierra Leone,Finance,gross,23.5,9427.66
+Sierra Leone,Finance,employer_cost,23.5,1414.15
